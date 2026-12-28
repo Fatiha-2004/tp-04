@@ -1,1 +1,15 @@
-input
+input:enabled{
+  border: 3px orange;
+}
+input:optional { 
+  border: 3px solid red; 
+}
+input:required { 
+  border: 3px solid #e74c3c; 
+}
+input:valid {
+ background-color: lightgreen;
+}
+input:invalid {
+ border: 2px solid red;
+}
