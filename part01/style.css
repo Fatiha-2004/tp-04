@@ -13,3 +13,9 @@ input:read-write {
 input:read-only { 
   background-color: #e0e0e0; 
 }
+input:optional { 
+  font-style: italic; 
+}
+input:required { 
+  border: 2px solid red; 
+}
