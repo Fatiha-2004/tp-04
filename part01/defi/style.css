@@ -1,15 +1,17 @@
-input:enabled{
-  border: 3px orange;
+input:checked{
+  outline: 3px solid orange;
 }
 input:optional { 
-  border: 3px solid red; 
+  border: 3px solid #0b6fbf; 
 }
 input:required { 
   border: 3px solid #e74c3c; 
 }
-input:valid {
- background-color: lightgreen;
+input:read-only{
+  background-color: #dddddd;
 }
-input:invalid {
- border: 2px solid red;
+input:out-of-range{
+  background-color:  #ffcccc;
+  color: #e74c3c;
+  font-weight: bold;
 }
