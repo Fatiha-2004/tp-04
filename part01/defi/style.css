@@ -1,3 +1,21 @@
-input: required{
+input:required{
   border: 3px solid red;
 }
+input:disabled{
+  background-color: gray;
+  color: white;
+}
+input:valid{
+  background-color: green;
+}
+input:invalid{
+  border: 2px solid red;
+}
+input:in-range{
+  font-weight: bold;
+}
+input:out-of-range{
+  color: red;
+  outline: 2px solid orange;
+}
+
